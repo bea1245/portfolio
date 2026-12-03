@@ -3,10 +3,158 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Beatriz Morales | Front-End Developer</title>
+    <link href="./style.css" rel="stylesheet" />
+    <!--font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--font awesome-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
   </head>
   <body>
-    <h1>My Projects</h1>
-    <a href="/portfolio/projects" target="_blank">Go to projects</a>
+    <!--heading / navigation-->
+    <!--hero section(your name, front end developer title, short introduction, and background image)-->
+    <!--projects-->
+    <!--tech skills-->
+    <!--about me(bio) a short intro about yourself and journey into development-->
+    <!--contact(email, github, linkedin and other relevant links)-->
+    <!--email, github, linkedin, resume-->
+    <header>
+      <div class="container">
+        <div class="logo">
+          <h1><a href="#">Beatriz Morales</a></h1>
+        </div>
+        <nav class="nav">
+          <ul class="nav-links">
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-text">
+            <h1>Front-End Developer</h1>
+            <p>
+              I'm a self-taught front-end developer with a passion for
+              programming and creating things for the web using JavaScript,
+              HTML, and CSS.
+            </p>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn">View My Projects</a>
+              <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="projects-section" id="projects">
+        <div class="container">
+          <h2 class="projects-heading">Projects</h2>
+          <div class="project-card">
+            <div class="project-one">
+              <h3>Audio Visualizer</h3>
+              <p>
+                An interactive music visualizer that brings audio to life
+                through animated graphics and real-time sound visualization.
+              </p>
+              <a href="./projects/audioVisualizer">View Project</a>
+            </div>
+            <div class="project-two">
+              <h3>Bowling Game</h3>
+              <p>
+                A browser-based bowling game where players can roll, knock down
+                pins, and keep track of their scores across multiple frames
+              </p>
+              <a href="./projects/bowlingGame">View Project</a>
+            </div>
+            <div class="project-three">
+              <h3>Real Estate Website</h3>
+              <p>
+                A modern real estate website featuring property listings,
+                detailed property information, and an intuitive browsing
+                experience.
+              </p>
+              <a href="./projects/realEstateWebsite">View Project</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="skills-section" id="skills">
+        <div class="container">
+          <h2 class="skills-heading">My Skills</h2>
+          <p>Technologies I work with</p>
+          <div class="skills">
+            <div class="skill">
+              <i class="fa-brands fa-html5"></i>
+              <h3>HTML</h3>
+            </div>
+            <div class="skill">
+              <i class="fa-brands fa-css3"></i>
+              <h3>CSS</h3>
+            </div>
+            <div class="skill">
+              <i class="fa-brands fa-js"></i>
+              <h3>JavaScript</h3>
+            </div>
+            <div class="skill">
+              <i class="fa-brands fa-react"></i>
+              <h3>React</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <h2 class="contact-heading">Let's Connect</h2>
+          <p>Drop a message or connect with me on social media.</p>
+          <form class="form">
+            <div class="form-container">
+              <input type="text" id="name" name="name" placeholder="Name" />
+              <input type="email" id="email" name="email" placeholder="Email" />
+              <textarea placeholder="Your message"></textarea>
+              <button>Send Message</button>
+            </div>
+          </form>
+          <!--email, gihtub, linkedin, resume-->
+          <div class="contact-info">
+            <span>Or connect directly</span>
+            <a href="mailto:beatrizmorales1245@gmail.com">
+              beatrizmorales1245@gmail.com
+            </a>
+
+            <!-- GitHub -->
+            <a
+              href="https://github.com/bea1245"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-github"></i>
+              Github
+            </a>
+
+            <!-- LinkedIn -->
+            <a
+              href="https://www.linkedin.com/in/beatriz-morales-3957901b3/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-linkedin"></i>
+              Linkedin
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
